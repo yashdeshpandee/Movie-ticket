@@ -33,7 +33,7 @@ all_seats = {"A1", "A2", "A3", "A4", "A5",
 
 # Streamlit runs this file again after every click.
 # session_state rembers the booked seats between runs.
-if "Booked" not in st.session_state:
+if "booked" not in st.session_state:
     st.session_state["booked"] = {}
 booked = st.session_state["booked"]
 
@@ -68,7 +68,7 @@ phone = phone_text.strip()
 coupon = coupon_text.strip().upper()
 
 # "a1, a2" -> ["A1", "A2"]
-seat_list = seat_text.upper().replace(" ", "").split(" ,")   # list
+seat_list = seat_text.upper().replace(" ", "").split(",")  # list
 seat_set = set(seat_list)                                    # set
 
 # ----------------- 5. CONDITIONS ----------------
